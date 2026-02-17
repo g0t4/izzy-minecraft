@@ -1,0 +1,29 @@
+{
+    "format_version": "1.10",
+    "minecraft:block": {
+        "description": {
+            "identifier": "custom:transparent_block",
+            "category": "construction",
+            "is_experimental": false,
+            "properties": {}
+        },
+        "components": {
+            "minecraft:material_instances": {
+                "*": {
+                    "texture": "transparent",
+                    "render_method": "alpha_test",
+                    "ambient_occlusion": false
+                }
+            },
+            "minecraft:loot": {
+                "table": "loot_tables/blocks/transparent_block.json"
+            },
+            "minecraft:destroy_time": 0.0,
+            "minecraft:explosion_resistance": 0.0,
+            "minecraft:creative_category": {
+                "group": "construction",
+                "category": "item"
+            }
+        }
+    }
+}

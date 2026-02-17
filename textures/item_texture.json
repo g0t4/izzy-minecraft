@@ -1,0 +1,9 @@
+{
+    "resource_pack_name": "transparent_block",
+    "texture_name": "transparent",
+    "texture_data": {
+        "transparent": {
+            "textures": "textures/blocks/transparent"
+        }
+    }
+}
