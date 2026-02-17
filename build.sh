@@ -26,7 +26,7 @@ if [[ -f "$OUTPUT" ]]; then
   rm "$OUTPUT"
 fi
 
-zip -r "$OUTPUT" . -x "*.git*" "build.sh" "*.md" "*.zip" "*.mcpack"
+zip -r "$OUTPUT" . -x "*.git*" "build.sh" "*.md" "*.zip" "*.mcpack" ".rag*" "*.DS_Store"
 
 echo "Bundle created: $OUTPUT"
 
